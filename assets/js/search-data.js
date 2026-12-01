@@ -113,6 +113,9 @@ ninja.data = [{
           section: "News",},{id: "news-tencent-hy4-is-released-now",
           title: 'Tencent Hy4 is released now.',
           description: "",
+          section: "News",},{id: "news-our-paper-bridgealign-bridging-preference-alignment-for-humanities-and-social-sciences-is-accepted-at-aaai-2027",
+          title: 'Our paper “BridgeAlign: Bridging Preference Alignment for Humanities and Social Sciences” is accepted...',
+          description: "",
           section: "News",},{
       id: 'light-theme',
       title: 'Change theme to light',
